@@ -5,4 +5,4 @@ We are a local chapter of Open Source Geospatial Foundation [OSGeo](https://www.
 
 ## Join us
 
-We meet monthly in first Wednesday, Download and add this calendar invite in yours calendar from [here](https://github.com/osgeonepal/RollingConvo/raw/main/data/osgeonepal_monthly_meetup.ics)
+We meet monthly in first Wednesday, Download and add this calendar invite in yours calendar from [here](https://github.com/osgeonepal/RollingConvo/raw/main/data/osgeonepal_monthly_meetup.ics) Hit CTRL+S to save raw content ! 
