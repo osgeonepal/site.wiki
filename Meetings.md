@@ -1,4 +1,5 @@
-# OSGeo Nepal Kickoff - September 5, 2023
+
+# [OSGeo Nepal Kickoff - September 5, 2023](../../README.md)
 
 - **Facilitator:** Tek Bahadur Kshetri
 - **Attendees:** Approx. 50 People
